@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CULT Barbershop, Слобожанське</title>
+<meta name="description" content="Чоловічі та дитячі стрижки, борода, камуфляж сивини, біозавивка. Слобожанське, Будинок побуту, 2 поверх, каб. 15. Запис 073 254 24 28.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alumni+Sans:ital,wght@0,500;0,800;1,900&family=IBM+Plex+Sans:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--red:#d4141c;--wall:#a7afac;--ink:#000;--paper:#f3f2ee}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 "IBM Plex Sans",Arial,sans-serif;color:var(--paper);background:#000}
+img{display:block;max-width:100%}a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.in{width:min(1240px,100% - 48px);margin:auto}
+.big{font:italic 900 clamp(64px,10.5vw,168px)/.8 "Alumni Sans",sans-serif;text-transform:uppercase;letter-spacing:-.01em}
+h2{font:italic 900 clamp(52px,7vw,104px)/.85 "Alumni Sans",sans-serif;text-transform:uppercase}
+.hand{font:600 34px/1 Caveat,cursive}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;padding:15px 28px;font-weight:600;text-decoration:none;clip-path:polygon(2% 0,100% 6%,98% 100%,0 92%)}
+.btn:hover{background:#fff;color:#000}
+.grit{position:relative;isolation:isolate}.grit:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* шапка */
+.top{display:flex;align-items:center;gap:28px;padding:20px 0}.logo{font:italic 900 46px/1 "Alumni Sans";text-decoration:none;letter-spacing:.02em}
+.top nav{display:flex;gap:24px;margin-left:auto}.top nav a{text-decoration:none}.top nav a:hover{color:var(--red)}
+/* перший екран */
+.hero{overflow:hidden}.hg{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:end;min-height:calc(100svh - 86px)}
+.ht{padding:40px 0 90px;position:relative;z-index:2}.ht p{max-width:26em;margin:34px 0 30px;font-size:19px}
+.ht .big span{display:block}.ht .big span:nth-child(2){padding-left:.5em}.ht .big span:nth-child(3){padding-left:1em}
+.hp{position:relative;height:min(660px,calc(100svh - 150px));min-height:520px;align-self:center;margin:30px 0}
+.hp .bru{position:absolute;left:-8%;right:-6%;top:22%;height:56%;width:114%;overflow:visible}
+.tp{position:absolute;margin:0;filter:drop-shadow(0 14px 18px #000a)}.tp img{width:100%;height:100%;object-fit:cover;clip-path:var(--tr);filter:grayscale(1) contrast(1.22) brightness(.96)}
+.p1{right:9%;top:0;width:52%;height:78%;transform:rotate(1.8deg);z-index:1}.p1 img{object-position:50% 40%}
+.p2{left:0;bottom:4%;width:38%;height:50%;transform:rotate(-5deg);z-index:2}.p2 img{object-position:50% 35%}
+.p3{right:0;bottom:0;width:33%;height:44%;transform:rotate(4deg);z-index:3}.p3 img{object-position:50% 40%}
+.tag{position:absolute;z-index:4;right:27%;bottom:47%;transform:rotate(-6deg);color:#fff;display:flex;align-items:flex-end;gap:4px}.tag svg{width:44px;height:44px;margin-bottom:-26px}
+/* до/після */
+.ba{background:var(--wall);color:#000;padding:100px 0}.bag{display:grid;grid-template-columns:1fr minmax(0,560px);gap:70px;align-items:center}
+.ba p{max-width:28em;margin:24px 0}.ba small{display:block;color:#2c3331}
+.cmp{position:relative;aspect-ratio:900/923;user-select:none;touch-action:pan-y;--x:50%;clip-path:var(--torn);background:#000;cursor:ew-resize}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.cmp .af{clip-path:inset(0 0 0 var(--x))}
+.cmp .ln{position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:var(--red)}
+.cmp .kn{position:absolute;top:50%;left:var(--x);width:58px;height:58px;margin:-29px;border-radius:50%;background:var(--red);display:grid;place-items:center;color:#fff;font-size:22px}
+.cmp .l1,.cmp .l2{position:absolute;bottom:22px;color:#fff;text-shadow:0 2px 8px #000}.cmp .l1{left:24px}.cmp .l2{right:24px}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp:has(input:focus-visible){outline:3px solid #000;outline-offset:4px}
+/* послуги */
+.sv{padding:100px 0}.sv h2{margin-bottom:46px}
+.row{display:grid;grid-template-columns:1fr auto auto;gap:24px;align-items:center;padding:16px 0;border-bottom:1px solid #333}
+.row b{font:800 clamp(26px,2.8vw,38px)/1.05 "Alumni Sans";text-transform:uppercase;letter-spacing:.01em}.row i{font-style:normal;white-space:nowrap;font-weight:600}.row i.q{color:#9a9a9a;font-weight:400}
+.row button{background:none;border:1.5px solid #555;padding:9px 16px}.row button:hover{border-color:var(--red);background:var(--red)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:60px}.tiles figure{position:relative}
+.tiles img{width:100%;aspect-ratio:3/4;object-fit:cover}.tiles figcaption{position:absolute;left:12px;bottom:10px;right:12px;font:italic 900 30px/.9 "Alumni Sans";text-transform:uppercase;text-shadow:0 2px 10px #000}
+.kid{margin-top:60px;display:flex;gap:30px;align-items:baseline;flex-wrap:wrap;border-top:4px solid var(--red);padding-top:26px}.kid .hand{color:var(--red)}
+/* запис */
+.bk{background:#fff;color:#000;padding:100px 0}.bkg{display:grid;grid-template-columns:1fr 380px;gap:70px;align-items:start;margin-top:44px}
+fieldset{border:0;padding:0;margin:0 0 28px;min-width:0}legend,label{font-weight:600;display:block;margin-bottom:10px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{border:1.5px solid #000;background:#fff;padding:9px 15px}.chips button:hover{background:#eee}
+.chips [aria-pressed=true]{background:#000;color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.bk input{width:100%;border:1.5px solid #000;padding:13px 14px;background:#fff}
+.err{color:var(--red);font-weight:600;min-height:28px}.hint{font-size:14px;color:#555}
+.tk{background:#000;color:#fff;padding:30px;position:sticky;top:20px;clip-path:polygon(0 0,100% 2%,100% 100%,2% 98%)}.tk h3{font:italic 900 46px/.9 "Alumni Sans";text-transform:uppercase;margin-bottom:18px}
+.tk .r{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid #333}.tk .r span{color:#aaa}.tk .btn{width:100%;margin-top:22px;text-align:center}.tk p{font-size:14px;margin-top:14px;color:#ccc}
+/* сертифікат */
+.gift{padding:90px 0;background:var(--red)}.gift .in{display:grid;grid-template-columns:1fr auto;gap:30px 60px;align-items:end}.gift p{max-width:34em;margin-top:18px;font-size:19px}.gift .btn{background:#000}.gift .btn:hover{background:#fff}
+footer{padding:60px 0 90px}footer .in{display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px}
+@media(max-width:900px){body{font-size:16px}.in{width:calc(100% - 36px)}.top nav{display:none}.top .btn{margin-left:auto;padding:11px 18px}
+.hg,.bag,.bkg,.gift .in,footer .in{grid-template-columns:minmax(0,1fr)}.hg{min-height:0}.ht{padding:20px 0 0}.ht p{margin:24px 0}.hp{height:118vw;min-height:0;margin:34px 0 10px}.p1{width:62%;right:4%}.p2{width:44%}.p3{width:38%}.tag{right:30%;bottom:46%}.tag .hand{font-size:26px}
+.ba,.sv,.bk{padding:64px 0}.bag{gap:36px}.tiles{grid-template-columns:1fr 1fr}.row{grid-template-columns:1fr auto;gap:6px 16px}.row i{grid-column:1;grid-row:2}.row button{grid-row:1/3;grid-column:2}.two{grid-template-columns:1fr}.tk{position:static}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="hero grit"><div class="in top"><a class="logo" href="#">CULT</a><nav><a href="#ba">До і після</a><a href="#sv">Послуги</a><a href="#gift">Сертифікат</a><a href="tel:+380732542428">073 254 24 28</a></nav><a class="btn" href="#bk">Записатися</a></div>
+<div class="in hg"><div class="ht"><h1 class="big"><span>Стрижка.</span><span>Борода.</span><span>Стиль.</span></h1><p>Чоловіча територія у Слобожанському. Будинок побуту, 2 поверх, кабінет 15. Тепер у нас двоє майстрів, тож вільний час знайдеться.</p><a class="btn" href="#bk">Обрати час</a></div>
+<div class="hp" aria-label="Роботи CULT">
+<svg class="bru" viewBox="0 0 800 300" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="br" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence type="fractalNoise" baseFrequency=".011 .045" numOctaves="4" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="46" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#br)" fill="#d4141c"><path d="M40 120 C180 70 420 60 760 70 L770 150 C520 140 260 160 30 210 Z"/><path d="M90 205 C300 175 520 170 740 160 L745 215 C540 225 330 235 100 255 Z"/></g><g fill="#d4141c"><circle cx="770" cy="40" r="7"/><circle cx="742" cy="255" r="4"/><circle cx="25" cy="240" r="5"/><circle cx="790" cy="110" r="3"/></g></svg>
+<figure class="tp p1"><img src="img/profile-tight.webp" alt="Клієнт CULT у профіль: короткий fade і борода з чітким контуром" width="640" height="1060"></figure>
+<figure class="tp p2"><img src="img/beard.webp" alt="Оформлена борода і коротка стрижка" width="900" height="1300" loading="lazy"></figure>
+<figure class="tp p3"><img src="img/fade.webp" alt="Чіткий перехід fade на потилиці" width="720" height="1088"></figure>
+<span class="tag"><span class="hand">чіткий fade</span><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M4 6 C26 6 36 16 34 36 M26 28 l8 9 7-10" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div></div></header>
+<main>
+<section class="ba" id="ba"><div class="in bag"><div><h2>Іноді досить кількох деталей</h2><p>Той самий клієнт, той самий ракурс, одна стрижка між кадрами. Потягніть повзунок, щоб порівняти.</p><small>Кадри з нашого відео в Instagram.</small></div>
+<div class="cmp" id="cmp"><img src="img/before.webp" alt="До стрижки: відросле волосся і густа борода"><img class="af" src="img/after.webp" alt="Після стрижки: короткий fade і оформлена борода"><div class="ln"></div><div class="kn" aria-hidden="true">⇆</div><span class="l1 hand">до</span><span class="l2 hand">після</span><input type="range" min="0" max="100" value="50" aria-label="Порівняти до і після"></div></div></section>
+<section class="sv grit" id="sv"><div class="in"><h2>Послуги та ціни</h2><div id="rows"></div>
+<div class="tiles"><figure><img src="img/fade.webp" alt="Чіткий перехід fade на потилиці" loading="lazy"><figcaption>Чіткий fade</figcaption></figure><figure><img src="img/beard.webp" alt="Борода з чіткими контурами" loading="lazy"><figcaption>Борода з характером</figcaption></figure><figure><img src="img/curls.webp" alt="Чоловіча біозавивка: об’ємні кучері" loading="lazy"><figcaption>Біозавивка</figcaption></figure><figure><img src="img/texture.webp" alt="Текстурна стрижка" loading="lazy"><figcaption>Текстура</figcaption></figure></div>
+<div class="kid"><span class="hand">Приводь сина</span><p>Дитяча стрижка в CULT: акуратно, спокійно і так, щоб він сам собі сподобався.</p></div></div></section>
+<section class="bk" id="bk"><div class="in"><h2>Запис без дзвінка</h2><form class="bkg" id="f" novalidate><div>
+<fieldset><legend>Послуга</legend><div class="chips" id="c-s"></div></fieldset><fieldset><legend>Майстер</legend><div class="chips" id="c-m"></div></fieldset><fieldset><legend>День</legend><div class="chips" id="c-d"></div></fieldset><fieldset><legend>Час</legend><div class="chips" id="c-t"></div><p class="hint">Графік у демо умовний: з 10:00 до 19:00.</p></fieldset>
+<div class="two"><label>Ім’я<input id="nm" autocomplete="name"></label><label>Телефон<input id="tel" type="tel" autocomplete="tel" placeholder="0XX XXX XX XX"></label></div><div class="err" id="err" role="alert"></div></div>
+<aside class="tk" id="tk" aria-live="polite"></aside></form></div></section>
+<section class="gift" id="gift"><div class="in"><div><h2>Подаруй йому годину для себе</h2><p>Подарунковий сертифікат на послугу або на суму. Оформити можна в барбершопі або в Direct.</p></div><a class="btn" href="https://www.instagram.com/cult.slob/">Написати в Direct</a></div></section></main>
+<footer><div class="in"><div><a class="logo" href="#">CULT</a><p>культ стилю. культ характеру. культ своїх.</p></div><p>Слобожанське, вул. Сергія Закори, 20<br>Будинок побуту, 2 поверх, кабінет 15</p><p><a href="tel:+380732542428">073 254 24 28</a><br><a href="https://www.instagram.com/cult.slob/">Instagram @cult.slob</a></p></div></footer>
+<script src="data.js"></script><script>
+const $=s=>document.querySelector(s),D=CU.days(10),S={s:0,m:0,day:D[0].id,t:null,done:null};
+if(!CU.slots(S.day).length)S.day=D[1].id;
+// рваний край фото
+const torn=[...Array(25)].map((_,i)=>`${i*100/24}% ${(i%2?1.4:0)+Math.random()*1.6}%`).concat([...Array(25)].map((_,i)=>`${100-i*100/24}% ${100-(i%2?1.4:0)-Math.random()*1.6}%`));
+$('#cmp').style.setProperty('--torn',`polygon(${torn.join(',')})`);
+// рвані краї для фото в шапці: усі чотири сторони
+const rip=n=>{const r=()=>Math.random()*2.2,p=[];for(let i=0;i<=n;i++)p.push(`${i*100/n}% ${r()}%`);for(let i=0;i<=n;i++)p.push(`${100-r()}% ${i*100/n}%`);for(let i=0;i<=n;i++)p.push(`${100-i*100/n}% ${100-r()}%`);for(let i=0;i<=n;i++)p.push(`${r()}% ${100-i*100/n}%`);return`polygon(${p.join(',')})`};
+document.querySelectorAll('.tp img').forEach(i=>i.style.setProperty('--tr',rip(22)));
+$('#cmp input').oninput=e=>$('#cmp').style.setProperty('--x',e.target.value+'%');
+$('#rows').innerHTML=SERV.map((s,i)=>`<div class="row"><b>${s[0]}</b><i class="${s[1]==null?'q':''}">${CU.price(s)}</i><button data-s="${i}" aria-label="Записатися: ${s[0]}">Записатися</button></div>`).join('');
+$('#rows').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;S.s=+b.dataset.s;S.done=null;draw();$('#bk').scrollIntoView()};
+const chips=(id,a,cur,k)=>{const el=$(id);el.innerHTML=a.map(x=>`<button type="button" data-v="${x[0]}" aria-pressed="${x[0]==cur}">${x[1]}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(!b)return;S[k]=isNaN(b.dataset.v)||k=='day'||k=='t'?b.dataset.v:+b.dataset.v;S.done=null;draw();$(`${id} [data-v="${b.dataset.v}"]`).focus({preventScroll:true})}};
+function draw(){const sl=CU.slots(S.day);if(!sl.includes(S.t))S.t=null;
+ chips('#c-s',SERV.map((s,i)=>[i,s[0]]),S.s,'s');chips('#c-m',MASTERS.map((m,i)=>[i,m]),S.m,'m');chips('#c-d',D.filter(d=>CU.slots(d.id).length).slice(0,7).map(d=>[d.id,d.label]),S.day,'day');chips('#c-t',sl.map(x=>[x,x]),S.t,'t');
+ const s=SERV[S.s],day=D.find(d=>d.id==S.day).full,rows=`<div class="r"><span>Послуга</span><b>${s[0]}</b></div><div class="r"><span>Майстер</span><b>${MASTERS[S.m]}</b></div><div class="r"><span>Коли</span><b>${day}, ${S.t||'оберіть час'}</b></div><div class="r"><span>Ціна</span><b>${CU.price(s)}</b></div>`;
+ $('#tk').innerHTML=S.done?`<h3>Запис ${S.done}</h3>${rows}<p>Це демо, запис нікуди не надіслано. У робочій версії він одразу прийде майстру в Telegram, а клієнту прийде нагадування.</p><button type="button" class="btn" id="ed">Змінити</button>`:`<h3>Твій запис</h3>${rows}<button class="btn">Записатися</button>`;
+ if(S.done)$('#ed').onclick=()=>{S.done=null;draw()}}
+$('#f').onsubmit=e=>{e.preventDefault();const nm=$('#nm').value.trim(),er=!S.t?['Оберіть час.','#c-t button']:!nm?['Напишіть ім’я.','#nm']:!CU.phone($('#tel').value)?['Перевірте телефон: потрібно 10 цифр, наприклад 073 254 24 28.','#tel']:null;$('#err').textContent=er?er[0]:'';if(er){$(er[1])?.focus();return}S.done=CU.code('CU');draw()};
+draw();
+</script></body></html>
